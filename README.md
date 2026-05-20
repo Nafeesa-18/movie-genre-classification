@@ -17,3 +17,9 @@ This project predicts movie genres using Machine Learning and NLP.
 
 ```bash
 streamlit run app.py
+
+##Author
+Nafeesa Hajira
+
+#Intern ID
+CITS1245
